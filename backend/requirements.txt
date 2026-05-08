@@ -1,0 +1,16 @@
+bcrypt==4.0.1
+cloudinary==1.44.1
+cryptography==46.0.3
+eventlet==0.40.4
+Flask==3.1.2
+flask-cors==6.0.1
+Flask-SocketIO==5.5.1
+groq==0.37.1
+PyJWT==2.10.1
+psycopg[binary]==3.2.1
+python-dotenv==1.2.1
+python-socketio==5.15.0
+requests==2.32.5
+Werkzeug==3.1.4
+supabase==1.1.1
+gunicorn==21.2.0
